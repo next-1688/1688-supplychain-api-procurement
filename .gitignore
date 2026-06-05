@@ -1,0 +1,8 @@
+.DS_Store
+*.pyc
+.skill_outputs/
+
+*.pyd
+*.pyo
+.env
+__pycache__/
